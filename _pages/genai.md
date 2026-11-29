@@ -8,7 +8,7 @@ author_profile: false
 In October 2026, I experimented with the cheapest paid tier of ChatGPT to see what kind of mathematics it would be able to summarize and do. The model I used at the time was an earlier GPT-Sol.
 
 
-[Floer K-theory and exotic Liouville Manifolds](files/genai/Floer_K_theory_and_exotic_Liouville_manifolds.pdf)
+[Floer K-theory and exotic Liouville Manifolds](./files/genai/Floer_K_theory_and_exotic_Liouville_manifolds.pdf)
 
 Integral_Khovanov_Mutation_Proof_Program.pdf
 
