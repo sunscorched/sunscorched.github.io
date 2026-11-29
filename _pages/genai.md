@@ -47,7 +47,7 @@ Surgeries](/files/genai/quantitative_instanton_torsion.pdf)
 [Symmetric Probes in the Monotone One-Point
 Blow-Up of $\mathbb{CP}^2$](/files/genai/symmetric_probes_monotone_F1.pdf)
 
-[](/files/genai/trefoil_noncommutative_charts.pdf)
+[Noncommutative Localization Charts for the Legendrian Trefoil](/files/genai/trefoil_noncommutative_charts.pdf)
 
 ## Research
 
