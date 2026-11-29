@@ -16,9 +16,9 @@ In October 2026, I experimented with the cheapest paid tier of ChatGPT to see wh
 
 [Weinstein Conjecture for Affine Varieties](/files/genai/affine_weinstein_mc_note.pdf)
 
-[](/files/genai/equivariant_generalized_gw_note.pdf)
+[Equivariant Generalized Gromov-Witten Classes](/files/genai/equivariant_generalized_gw_note.pdf)
 
-[](/files/genai/fermat_partial_conjugations.pdf)
+[Partial Conjugations of Fermat Monodromy](/files/genai/fermat_partial_conjugations.pdf)
 
 [](/files/genai/flexible_affine_research_note.pdf)
 
