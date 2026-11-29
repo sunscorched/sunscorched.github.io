@@ -38,14 +38,14 @@ Surgeries](/files/genai/quantitative_instanton_torsion.pdf)
 
 [The 11/8 Conjecture for 4-Manifolds of Fixed Degree in $\mathbb{CP}^3$](/files/genai/restricted_11_8_CP3.pdf)
 
-[](/files/genai/stable_homotopy_primer.pdf)
+[Stable Homotopy Theory Primer and Computation Near the 96-Stem](/files/genai/stable_homotopy_primer.pdf)
 
-[](/files/genai/surgery_spectral_bounds.pdf)
+[Family of Knot Surgeries and Coexact Spectral Bounds](/files/genai/surgery_spectral_bounds.pdf)
 
-[Diract Operator](/files/genai/dirac_dehn_filling.pdf)
+[Spectral Bounds for the Dirac Operator](/files/genai/dirac_dehn_filling.pdf)
 
-
-[](/files/genai/symmetric_probes_monotone_F1.pdf)
+[Symmetric Probes in the Monotone One-Point
+Blow-Up of $\mathbb{CP}^2$](/files/genai/symmetric_probes_monotone_F1.pdf)
 
 [](/files/genai/trefoil_noncommutative_charts.pdf)
 
