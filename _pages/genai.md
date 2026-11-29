@@ -7,14 +7,14 @@ author_profile: false
 
 In October 2026, I experimented with the cheapest paid tier of ChatGPT to see what kind of mathematics it would be able to summarize and do. The model I used at the time was an earlier GPT-Sol.
 
+## Exposition and Small Results
+
 
 [Floer K-theory and exotic Liouville Manifolds](/files/genai/Floer_K_theory_and_exotic_Liouville_manifolds.pdf)
 
 [Integral Khovanov Homology and Conway Mutation](/files/genai/Integral_Khovanov_Mutation_Proof_Program.pdf)
 
 [Weinstein Conjecture for Affine Varieties](/files/genai/affine_weinstein_mc_note.pdf)
-
-[](/files/genai/dirac_dehn_filling.pdf)
 
 [](/files/genai/equivariant_generalized_gw_note.pdf)
 
@@ -40,8 +40,13 @@ In October 2026, I experimented with the cheapest paid tier of ChatGPT to see wh
 
 [](/files/genai/surgery_spectral_bounds.pdf)
 
-/files/genai/symmetric_probes_monotone_F1.pdf
+[Diract Operator](/files/genai/dirac_dehn_filling.pdf)
 
-/files/genai/trefoil_noncommutative_charts.pdf
 
-/files/genai/sphere_spaces_tangent_rays.pdf
+[](/files/genai/symmetric_probes_monotone_F1.pdf)
+
+[](/files/genai/trefoil_noncommutative_charts.pdf)
+
+## Research
+
+[Free Sphere Space and $E_3$ Structures](/files/genai/sphere_spaces_tangent_rays.pdf)
