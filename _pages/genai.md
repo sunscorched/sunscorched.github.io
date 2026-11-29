@@ -30,7 +30,7 @@ and their Suspensions](/files/genai/flexible_affine_research_note.pdf): Casals-M
 
 [Milnor Fillings of a Family of Nonsandwiched Rational Links](/files/genai/gamma_r_milnor_fillings.pdf: Baykur-Némethi-Plamenevskaya prove bounded topology for Milnor fillings of a fixed link, and finiteness up to diffeomorphism for sandwiched links. In this note, we study a family of links of nonsandwchich rational singularities which admit finitely many Milnor fillings.
 
-[Hirzebruch’s Prize Question: Monster Action on 24-dim String Manifold](/files/genai/hirzebruch_monster_note.pdf): In 
+[Hirzebruch’s Prize Question: Monster Action on 24-dim String Manifold](/files/genai/hirzebruch_monster_note.pdf): Hirzebruch asked if there exists a 24-dim smooth string manifold with some prescribed characteristic classes admitting a Monster group action. Hopkins-Mahowald abstractly proved the existence of such a manifold with all the properties except the Monster action part using the string orientation $\text{MString} \to \text{tmf}. This note outlines some of the history of the problem and then explores via rather simple finite group theory what such a string manifold with a nontrivial Monster action would entail. For example, because the smallest nontrivial irreducible representation of the Monster is 196,883, there can be no global fixed point on a 24-dim smooth manifold with a nontrivial Monster action.
 
 [Exotic Symplectic Forms on K3](/files/genai/luttinger_k3_divisibility.pdf)
 
