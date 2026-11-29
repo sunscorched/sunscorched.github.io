@@ -11,6 +11,8 @@ In October 2026, I experimented with the cheapest paid tier of ChatGPT to see wh
 2. I do not have the bandwidth to parse the outputs of the LLM. The model I used does not exposit and explain math like any human I know so it was difficult to really see what insight there may be. Therefore, I do **not** claim any result is accurate or true though the language below may sometimes sound like that; e.g. "In this note, we show that all knotted tangles are equivalent to tangled knots."
 3. The PDFs sort of reveal the history of the prompts. If I ask the model to do XYZ and then summarize it all, it often still explains X, Y, and Z, even if Y makes X redundant. Trying to get a clean summary often ended up with text that alluded to something that had been removed/edited. I decided to not spend more tokens/time trying to get more readable output.
 
+In a way, this is my own "AI-generated dump" but I really do hope that this is much less disruptive than OpenAI's dump from September 2026.
+
 ## Exposition and Small Results
 
 Most of these PDFs are not organized like an expository or research note. It is a mix of the two since my goal was to learn some known math and occasionally, see if some small result could be proved. The small results are likely known to experts but even so, I've tried to stay away from problems that someone might be working on as to not step on any human researcher's toes.
