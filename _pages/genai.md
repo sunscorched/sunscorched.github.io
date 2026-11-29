@@ -21,7 +21,7 @@ Most of these PDFs are not organized like any expository nor research note. It i
 
 [Equivariant Generalized Gromov-Witten Classes](/files/genai/equivariant_generalized_gw_note.pdf): Initially, I was looking for an alternative proof to McDuff's result: if a closed symplectic manifold admits a Hamiltonian $S^1$ action, then it is uniruled; i.e. the rational 1-point GW invariant is nonzero. The thought was to use global Kuranishi charts but it looks like this would only simplify a small part of her overall argument. However, it does lead to the possibility of GW invariants over extraordinary cohomology theories, typically complex oriented theories as discussed in the first paper of Abouzaid-McLean-Smith.
 
-[Partial Conjugations of Fermat Monodromy](/files/genai/fermat_partial_conjugations.pdf)
+[Partial Conjugations of Fermat Monodromy](/files/genai/fermat_partial_conjugations.pdf): There are many interesting results regarding Stein and Milnor fillings. For example, given a contact manifold that is the link of a mild singularity, there are only finitely many Milnor fillings even if there are infinitely many Stein fillings. In this note, we attempt to construct a non-Milnor filling arising from a Fermat sextic that has all of the same "classical" invariants as a Milnor filling. We do not succeed but record some of the observations made along the way. One is regarding factorizations of the monodromy map and the other is about some related Seiberg-Witten invariants.
 
 [Flexible Affine Hypersurfaces
 and their Suspensions](/files/genai/flexible_affine_research_note.pdf)
