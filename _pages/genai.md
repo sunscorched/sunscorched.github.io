@@ -9,6 +9,7 @@ In October 2026, I experimented with the cheapest paid tier of ChatGPT to see wh
 
 1. It was better to have the model work at "max" effort but give it smaller, iterative tasks. On the other hand, even after breaking the main goal into smaller steps, it would not complete the smaller steps but stop early.
 2. I do not have the bandwidth to parse the outputs of the LLM. The model I used does not exposit and explain math like any human I know so it was difficult to really see if what insight there may be. Therefore, I do **not** claim any result is accurate or true.
+3. The PDFs sort of reveal the history of the prompts. If I ask the model to do XYZ and then summarize it all, it often still explains X, Y, and Z, even if Y makes X redundant. I decided to not spend more tokens/time on trying to get more readable output.
 
 ## Exposition and Small Results
 
@@ -16,7 +17,7 @@ Most of these PDFs are not organized like any expository nor research note. It i
 
 [Integral Khovanov Homology and Conway Mutation](/files/genai/Integral_Khovanov_Mutation_Proof_Program.pdf)
 
-[Weinstein Conjecture for Affine Varieties](/files/genai/affine_weinstein_mc_note.pdf)
+[Weinstein Conjecture and Affine Varieties](/files/genai/affine_weinstein_mc_note.pdf): The Weinstein Conjecture states that for any closed contact manifold $(Y,\alpha)$, there exists a closed Reeb orbit. The result was proved in dimension 3 by Taubes using Seiberg-Witten theory. The general conjecture is still unresolved but one might try to prove it for contact manifolds that are boundaries for a cutoff of a smooth complex algebraic variety. There are many results that already establish this in specific cases. For more general cases, one might try to produce a Maurer-Cartan element for symplectic cohomology.
 
 [Equivariant Generalized Gromov-Witten Classes](/files/genai/equivariant_generalized_gw_note.pdf)
 
