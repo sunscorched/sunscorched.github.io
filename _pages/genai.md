@@ -8,7 +8,7 @@ author_profile: false
 In October 2026, I experimented with the cheapest paid tier of ChatGPT to see what kind of mathematics it would be able to summarize and do. The model I used at the time was an earlier GPT-Sol. I've learned a few lessons from this experiment:
 
 1. It was better to have the model work at "max" effort but give it smaller, iterative tasks. On the other hand, even after breaking the main goal into smaller steps, it would not complete the smaller steps but stop early.
-2. I do not have the bandwidth to parse the outputs of the LLM. The model I used does not exposit and explain math like any human I know so it was difficult to really see if what insight there may be. Therefore, I do **not** claim any result is accurate or true.
+2. I do not have the bandwidth to parse the outputs of the LLM. The model I used does not exposit and explain math like any human I know so it was difficult to really see if what insight there may be. Therefore, I do **not** claim any result is accurate or true though the language below may sometimes sound like that; e.g. "In this note, we show that all Socrates are mortal except for the exceptional Phaedo class."
 3. The PDFs sort of reveal the history of the prompts. If I ask the model to do XYZ and then summarize it all, it often still explains X, Y, and Z, even if Y makes X redundant. I decided to not spend more tokens/time on trying to get more readable output.
 
 ## Exposition and Small Results
@@ -24,7 +24,7 @@ Most of these PDFs are not organized like any expository nor research note. It i
 [Partial Conjugations of Fermat Monodromy](/files/genai/fermat_partial_conjugations.pdf): There are many interesting results regarding Stein and Milnor fillings. For example, given a contact manifold that is the link of a mild singularity, there are only finitely many Milnor fillings even if there are infinitely many Stein fillings. In this note, we attempt to construct a non-Milnor filling arising from a Fermat sextic that has all of the same "classical" invariants as a Milnor filling. We do not succeed but record some of the observations made along the way. One is regarding factorizations of the monodromy map and the other is about some related Seiberg-Witten invariants.
 
 [Flexible Affine Hypersurfaces
-and their Suspensions](/files/genai/flexible_affine_research_note.pdf)
+and their Suspensions](/files/genai/flexible_affine_research_note.pdf): Casals-Murphy studied a family of smooth affine manifolds which are Weinstein flexible. A consequence of being flexible is that many Floer theoretic invariants vanish and two flexible Weinstein structures are Weinstein homotopic if and only if their underlying symplectic forms are homotopic as non-degenerate 2-forms. One can create more affine varieties via a "suspension" process which uses branched cyclic covers. In this note, the focus is on a larger family of flexible affine varieties
 
 [Floer K-theory and Exotic Liouville Manifolds](/files/genai/Floer_K_theory_and_exotic_Liouville_manifolds.pdf): At the time of making this PDF, it had been a few years since Tim Large announced the existence of Liouville manifolds with trivial integral symplectic cohomology but nontrivial K-theory symplectic cohomology. The result should follow from his thesis but since no preprint (as far as I know) has been posted, I asked ChatGPT to summarize the result.
 
