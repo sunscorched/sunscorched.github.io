@@ -5,10 +5,14 @@ permalink: /genai/
 author_profile: false
 ---
 
-In October 2026, I experimented with the cheapest paid tier of ChatGPT to see what kind of mathematics it would be able to summarize and do. The model I used at the time was an earlier GPT-Sol.
+In October 2026, I experimented with the cheapest paid tier of ChatGPT to see what kind of mathematics it would be able to summarize and do. The model I used at the time was an earlier GPT-Sol. I've learned a few lessons from this experiment:
+
+1. It was better to have the model work at "max" effort but give it smaller, iterative tasks. On the other hand, even after breaking the main goal into smaller steps, it would not complete the smaller steps but stop early.
+2. I do not have the bandwidth to parse the outputs of the LLM. The model I used does not exposit and explain math like any human I know so it was difficult to really see if what insight there may be. Therefore, I do **not** claim any result is accurate or true.
 
 ## Exposition and Small Results
 
+Most of these PDFs are not organized like any expository nor research note. It is a mix of the two since my goal was to learn some known math and occasionally, see if some small result could be proved. The small results are likely known to experts. I've tried to stay away from significant problems as to not step on any human researcher's toes.
 
 [Floer K-theory and exotic Liouville Manifolds](/files/genai/Floer_K_theory_and_exotic_Liouville_manifolds.pdf)
 
