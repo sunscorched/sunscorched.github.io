@@ -33,9 +33,10 @@ and their Suspensions](/files/genai/flexible_affine_research_note.pdf)
 
 [Oba's Constructions and ADE Fillings](/files/genai/oba_ade_fillings.pdf)
 
-[](/files/genai/quantitative_instanton_torsion.pdf)
+[2-Primary Torsion in Instanton Homology of Knot
+Surgeries](/files/genai/quantitative_instanton_torsion.pdf)
 
-[](/files/genai/restricted_11_8_CP3.pdf)
+[The 11/8 Conjecture for 4-Manifolds of Fixed Degree in $\mathbb{CP}^3$](/files/genai/restricted_11_8_CP3.pdf)
 
 [](/files/genai/stable_homotopy_primer.pdf)
 
