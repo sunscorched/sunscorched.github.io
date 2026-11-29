@@ -39,9 +39,9 @@ and their Suspensions](/files/genai/flexible_affine_research_note.pdf): Casals-M
 [Oba's Constructions and ADE Fillings](/files/genai/oba_ade_fillings.pdf): Baykur–Némethi–Plamenevskaya ask whether the canonical contact link of a rational surface singularity can admit infinitely many pairwise non-diffeomorphic Stein fillings or minimal symplectic fillings. The original context is for contact 3-manifolds but one can ask the same question in higher dimensions. The note began from an attempt to adapt Oba's construction to find an infinite family of examples for the link of a rational surface singularity of real dimension 7. However, the constructions fail to provide an infinite family. Either, we get finitely many fillings or we get examples which cannot be the fillings for links of singularities.
 
 [2-Primary Torsion in Instanton Homology of Knot
-Surgeries](/files/genai/quantitative_instanton_torsion.pdf): If $K \subset S^3$ is a knot, one can perform surgery, given a reduced rational number $p/q$, to produce a new manifold. The number of 2-primary summands in the instanton homology of this manifold is related to the dimension of the knot instanton homology.
+Surgeries](/files/genai/quantitative_instanton_torsion.pdf): If $K \subset S^3$ is a knot, one can perform surgery, given a reduced rational number $p/q$, to produce a new manifold. The number of 2-primary summands in the instanton homology of this manifold is related to the dimension of the knot instanton homology via an inequality. This is not a new result; the note is mainly exposition of these invariants and makes a few deductions.
 
-[The 11/8 Conjecture for 4-Manifolds of Fixed Degree in $\mathbb{CP}^3$](/files/genai/restricted_11_8_CP3.pdf)
+[The 11/8 Conjecture for 4-Manifolds of Fixed Degree in $\mathbb{CP}^3$](/files/genai/restricted_11_8_CP3.pdf): Let $M$ be a closed, oriented smooth spin 4-manifold and $b_2$ its 2nd Betti number and $\sigma$ its signature. The 11/8 Conjecture of Matsumoto says that $b_2 \geq \frac{11}{8}|\sigma|$.
 
 [Stable Homotopy Theory Primer and Computation Near the 96-Stem](/files/genai/stable_homotopy_primer.pdf)
 
