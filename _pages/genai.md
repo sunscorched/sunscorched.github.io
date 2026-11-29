@@ -45,7 +45,7 @@ Surgeries](/files/genai/quantitative_instanton_torsion.pdf): If $K \subset S^3$ 
 
 [Stable Homotopy Theory Primer and Computation Near the 96-Stem](/files/genai/stable_homotopy_primer.pdf): This note is mostly for me to learn some stable and motivic homotopy theory in the context of computing the stable homotopy groups of spheres. One of the tools for such computations is the Adam-Novikov spectral sequence which involves the careful study of differentials for getting at the 96th stable stem.
 
-[Family of Knot Surgeries and Coexact Spectral Bounds](/files/genai/surgery_spectral_bounds.pdf):
+[Family of Knot Surgeries and Coexact Spectral Bounds](/files/genai/surgery_spectral_bounds.pdf): For a particular family of alternating knots parametrized by $m$, we study their branched double covers which give rise to manifolds $Y_m$. They can be described as originating from a particular hyperbolic 3-manifold which is listed as m036 in SnapPy. For $m \geq 9$, the corresponding $Y_m$ are all closed hyperbolic rational homology spheres. Any Riemannian metric gives rise to the Hodge-Laplacian which acts on differential forms. In particular, for the coexact 1-forms, the smallest eigenvalue for these $Y_m$ are always positive but less than 2. Lin-Lipnowski showed via a Selberg trace formula that if the smallest eigenvalue is larger than 2, then the 3-manifold must be an L-space. Our particular examples are already known to be L-spaces by Ozsváth-Szabó so it's interesting to note that their smallest eigenvalues are below 2.
 
 [Spectral Bounds for the Dirac Operator](/files/genai/dirac_dehn_filling.pdf):
 
