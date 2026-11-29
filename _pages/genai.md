@@ -12,9 +12,7 @@ In October 2026, I experimented with the cheapest paid tier of ChatGPT to see wh
 
 ## Exposition and Small Results
 
-Most of these PDFs are not organized like any expository nor research note. It is a mix of the two since my goal was to learn some known math and occasionally, see if some small result could be proved. The small results are likely known to experts. I've tried to stay away from significant problems as to not step on any human researcher's toes.
-
-[Floer K-theory and exotic Liouville Manifolds](/files/genai/Floer_K_theory_and_exotic_Liouville_manifolds.pdf)
+Most of these PDFs are not organized like any expository nor research note. It is a mix of the two since my goal was to learn some known math and occasionally, see if some small result could be proved. The small results are likely known to experts but even so, I've tried to stay away from problems that someone might be working on as to not step on any human researcher's toes.
 
 [Integral Khovanov Homology and Conway Mutation](/files/genai/Integral_Khovanov_Mutation_Proof_Program.pdf)
 
@@ -26,6 +24,8 @@ Most of these PDFs are not organized like any expository nor research note. It i
 
 [Flexible Affine Hypersurfaces
 and their Suspensions](/files/genai/flexible_affine_research_note.pdf)
+
+[Floer K-theory and Exotic Liouville Manifolds](/files/genai/Floer_K_theory_and_exotic_Liouville_manifolds.pdf): At the time of making this PDF, it had been a few years since Tim Large announced the existence of Liouville manifolds with trivial integral symplectic cohomology but nontrivial K-theory symplectic cohomology. The result should follow from his thesis but since no preprint (as far as I know) has been posted, I asked ChatGPT to summarize the result.
 
 [Milnor Fillings of a Family of Nonsandwiched Rational Links](/files/genai/gamma_r_milnor_fillings.pdf)
 
