@@ -27,11 +27,11 @@ and their Suspensions](/files/genai/flexible_affine_research_note.pdf)
 
 [Hirzebruch’s Prize Question: Monster Action on 24-dim String Manifold](/files/genai/hirzebruch_monster_note.pdf)
 
-[](/files/genai/luttinger_k3_divisibility.pdf)
+[Exotic Symplectic Forms on K3](/files/genai/luttinger_k3_divisibility.pdf)
 
-[](/files/genai/nearby_lagrangian_counterexample_summary.pdf)
+[OpenAI Counterexample to the Nearby Lagrangian Conjecture](/files/genai/nearby_lagrangian_counterexample_summary.pdf)
 
-[](/files/genai/oba_ade_fillings.pdf)
+[Oba's Constructions and ADE Fillings](/files/genai/oba_ade_fillings.pdf)
 
 [](/files/genai/quantitative_instanton_torsion.pdf)
 
