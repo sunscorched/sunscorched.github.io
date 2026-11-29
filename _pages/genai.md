@@ -20,11 +20,12 @@ In October 2026, I experimented with the cheapest paid tier of ChatGPT to see wh
 
 [Partial Conjugations of Fermat Monodromy](/files/genai/fermat_partial_conjugations.pdf)
 
-[](/files/genai/flexible_affine_research_note.pdf)
+[Flexible Affine Hypersurfaces
+and their Suspensions](/files/genai/flexible_affine_research_note.pdf)
 
-[](/files/genai/gamma_r_milnor_fillings.pdf)
+[Milnor Fillings of a Family of Nonsandwiched Rational Links](/files/genai/gamma_r_milnor_fillings.pdf)
 
-[](/files/genai/hirzebruch_monster_note.pdf)
+[Hirzebruch’s Prize Question: Monster Action on 24-dim String Manifold](/files/genai/hirzebruch_monster_note.pdf)
 
 [](/files/genai/luttinger_k3_divisibility.pdf)
 
