@@ -18,27 +18,27 @@ In October 2026, I experimented with the cheapest paid tier of ChatGPT to see wh
 
 [](/files/genai/equivariant_generalized_gw_note.pdf)
 
-/files/genai/fermat_partial_conjugations.pdf
+[](/files/genai/fermat_partial_conjugations.pdf)
 
-/files/genai/flexible_affine_research_note.pdf
+[](/files/genai/flexible_affine_research_note.pdf)
 
-/files/genai/gamma_r_milnor_fillings.pdf
+[](/files/genai/gamma_r_milnor_fillings.pdf)
 
-/files/genai/hirzebruch_monster_note.pdf
+[](/files/genai/hirzebruch_monster_note.pdf)
 
-/files/genai/luttinger_k3_divisibility.pdf
+[](/files/genai/luttinger_k3_divisibility.pdf)
 
-/files/genai/nearby_lagrangian_counterexample_summary.pdf
+[](/files/genai/nearby_lagrangian_counterexample_summary.pdf)
 
-/files/genai/oba_ade_fillings.pdf
+[](/files/genai/oba_ade_fillings.pdf)
 
-/files/genai/quantitative_instanton_torsion.pdf
+[](/files/genai/quantitative_instanton_torsion.pdf)
 
-/files/genai/restricted_11_8_CP3.pdf
+[](/files/genai/restricted_11_8_CP3.pdf)
 
-/files/genai/stable_homotopy_primer.pdf
+[](/files/genai/stable_homotopy_primer.pdf)
 
-/files/genai/surgery_spectral_bounds.pdf
+[](/files/genai/surgery_spectral_bounds.pdf)
 
 /files/genai/symmetric_probes_monotone_F1.pdf
 
