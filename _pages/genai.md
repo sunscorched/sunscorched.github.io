@@ -15,11 +15,11 @@ In October 2026, I experimented with the cheapest paid tier of ChatGPT to see wh
 
 Most of these PDFs are not organized like any expository nor research note. It is a mix of the two since my goal was to learn some known math and occasionally, see if some small result could be proved. The small results are likely known to experts but even so, I've tried to stay away from problems that someone might be working on as to not step on any human researcher's toes.
 
-[Integral Khovanov Homology and Conway Mutation](/files/genai/Integral_Khovanov_Mutation_Proof_Program.pdf)
+[Integral Khovanov Homology and Conway Mutation](/files/genai/Integral_Khovanov_Mutation_Proof_Program.pdf): 
 
 [Weinstein Conjecture and Affine Varieties](/files/genai/affine_weinstein_mc_note.pdf): The Weinstein Conjecture states that for any closed contact manifold $(Y,\alpha)$, there exists a closed Reeb orbit. The result was proved in dimension 3 by Taubes using Seiberg-Witten theory. The general conjecture is still unresolved but one might try to prove it for contact manifolds that are boundaries for a cutoff of a smooth complex algebraic variety. There are many results that already establish this in specific cases. For more general cases, one might try to produce a Maurer-Cartan element for symplectic cohomology.
 
-[Equivariant Generalized Gromov-Witten Classes](/files/genai/equivariant_generalized_gw_note.pdf)
+[Equivariant Generalized Gromov-Witten Classes](/files/genai/equivariant_generalized_gw_note.pdf): Initially, I was looking for an alternative proof to McDuff's result: if a closed symplectic manifold admits a Hamiltonian $S^1$ action, then it is uniruled; i.e. the rational 1-point GW invariant is nonzero. The thought was to use global Kuranishi charts but it looks like this would only simplify a small part of her overall argument. However, it does lead to the possibility of GW invariants over extraordinary cohomology theories, typically complex oriented theories as discussed in the first paper of Abouzaid-McLean-Smith.
 
 [Partial Conjugations of Fermat Monodromy](/files/genai/fermat_partial_conjugations.pdf)
 
