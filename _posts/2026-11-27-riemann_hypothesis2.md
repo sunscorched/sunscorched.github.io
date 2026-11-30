@@ -39,13 +39,19 @@ In the previous post on the Riemann Hypothesis, we showed how $\zeta$ relates to
 
 $-\dfrac{\zeta'(s)}{\zeta(s)}=\sum^\infty_{n=1}\dfrac{\Lambda(n)}{n^s}$.
 
-But the sum is really over only powers of primes. The LHS has simple poles at the zeros of $\zeta$ and by Weierstrass Factorization, we can express the LHS in terms of the zeros of $\zeta$. In particular, denote the nontrivial zeros of $\zeta$ with $\rho$:
+But the sum is really over only powers of primes. The LHS has simple poles at the zeros of $\zeta$ and also, when we analytically continue to the entire complex plane, $\zeta$ has a simple pole at $s=1$. So near $s=1$, $\zeta(s) \approx \dfrac{1}{s-1}$ and thus, $-\dfrac{\zeta'(s)}{\zeta(s)} \approx \dfrac{1}{s-1}$ as well.
+
+A general principle of analytic number theory is that when we have a generating function like $\zeta$, the analytic behavior of the function controls the asymptotic behavior of the sequence that it generates. For example, if $\psi(x) = \sum_{n\leq x}\Lambda(n)$ is the Chebyshev function, the $\zeta$ pole at $s=1$ suggests that the growth rate of $\psi(x) \approx x$.
+
+By Weierstrass Factorization, we can express the LHS of the above equation in terms of the zeros of $\zeta$. In particular, denote the nontrivial zeros of $\zeta$ with $\rho$:
 
 $-\dfrac{\zeta'(s)}{\zeta(s)} = \dfrac{1}{s-1}-\sum_\rho \dfrac{1}{s-\rho}+\text{other stuff}$
 
-If instead we use the Chebyshev function, we have:
+If we instead use the Chebyshev function, we have:
 
 $\psi(x) = x-\sum_\rho \frac{x^\rho}{\rho} -\ln 2\pi-\frac{1}{2}\ln (1-x^{-2})$
+
+Note the $\psi(x) \approx x$ is an okay approximation and the terms coming from the nontrivial zeros are "corrections."
 
 If we assume the Riemann Hypothesis, then the $\rho = \dfrac{1}{2}\pm i\gamma$. Introducing and then expanding exponentials gives some sines and cosines. We find that $\psi(x) \approx x- 2\sqrt{x}\sum_{\gamma > 0} \dfrac{\sin(\gamma \ln x)}{\gamma}-\ln(2\pi)$ if the Riemann Hypothesis is true. This shows us the amplitude and frequency of the "waves" contributed by the nontrivial zeros.
 
