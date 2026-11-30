@@ -35,7 +35,7 @@ OpenAI's proof is being reviewed but prior to its announcement we've not been ab
 
 I've been asserting that nontrivial zeros of $\zeta$ are related to the distribution of primes but how do we see this more precisely? Since $\dfrac{d}{ds} \ln f(s) = \dfrac{f'(s)}{f(s)}$, we call the RHS the logarithmic derivative of a function. Let $\Lambda(n)$ be the function which equals $\ln p$ when $n$ is a power of a prime $p$ and 0 otherwise. This $\Lambda$ is a bit unwieldly because it jumps up and down. For example, $\Lambda(25)> \Lambda(27)$. So to get a monotonically increasing function, we can use the Chebyshev function $\psi(x) = \sum_{n \leq x}\Lambda(n)$.
 
-In the previous post on the Riemann Hypothesis, we showed how $\zeta$ relates to this function, namely via the logarithmic derivative:
+In the previous post on the Riemann Hypothesis, we showed how $\zeta$ relates to this function, namely via the logarithmic derivative when $\text{Re}(s)>1$:
 
 $-\dfrac{\zeta'(s)}{\zeta(s)}=\sum^\infty_{n=1}\dfrac{\Lambda(n)}{n^s}$.
 
