@@ -53,7 +53,7 @@ $\psi(x) = x-\sum_\rho \frac{x^\rho}{\rho} -\ln 2\pi-\frac{1}{2}\ln (1-x^{-2})$
 
 Note the $\psi(x) \approx x$ is an okay approximation and the terms coming from the nontrivial zeros are "corrections."
 
-If we assume the Riemann Hypothesis, then the $\rho = \dfrac{1}{2}\pm i\gamma$. Introducing and then expanding exponentials gives some sines and cosines. We find that $\psi(x) \approx x- 2\sqrt{x}\sum_{\gamma > 0} \dfrac{\sin(\gamma \ln x)}{\gamma}-\ln(2\pi)$ if the Riemann Hypothesis is true. This shows us the amplitude and frequency of the "waves" contributed by the nontrivial zeros.
+If we assume the Riemann Hypothesis, then the $\rho = \dfrac{1}{2}\pm i\gamma$. Introducing and then expanding exponentials gives some sines and cosines. We find that $\psi(x) \approx x- 2\sqrt{x}\sum_{\gamma > 0} \dfrac{\sin(\gamma \ln x)}{\gamma}-\ln(2\pi)$ if the Riemann Hypothesis is true. This shows us the amplitude and frequency of the "waves" contributed by the nontrivial zeros. If the real part of a particular zero is $\beta > 1/2$, then instead of $x^{1/2}$, we'd have a larger contribution of $x^\beta$ from the zero.
 
 ## The Generalized Riemann Hypothesis
 
